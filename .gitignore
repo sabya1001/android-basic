@@ -1,0 +1,20 @@
+# Python Environment
+backend/venv/
+backend/__pycache__/
+*.pyc
+
+# Database
+backend/marketplace.db
+backend/marketplace.db-journal
+
+# Android Studio / Gradle
+.gradle/
+.idea/
+build/
+app/build/
+local.properties
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
